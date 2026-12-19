@@ -1,0 +1,15 @@
+**/[Ll]ibrary/
+**/[Tt]emp/
+**/[Ll]ogs/
+**/UserSettings/
+**/obj/
+**/Builds/
+**/.vs/
+*.csproj
+*.sln
+*.slnx
+*.log
+*.zip
+.DS_Store
+.env*
+__pycache__/

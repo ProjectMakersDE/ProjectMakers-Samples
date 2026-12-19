@@ -1,0 +1,8 @@
+# Keep Unity's serialized empty fields identical to the downloadable project.
+*.asset whitespace=-blank-at-eol
+*.unity whitespace=-blank-at-eol
+*.mat whitespace=-blank-at-eol
+*.meta whitespace=-blank-at-eol
+*.bytes binary
+*.exr binary
+*.png binary
